@@ -67,6 +67,7 @@ A C# Windows Forms system developed as part of the Advanced Programming course a
 2. Check the connection string in the server's App.config.
 3. Run the **Server** project first and start listening.
 4. Run one or more **Client** instances, connect, and log in with an active customer ID.
+**Create the database in SQL Server Express using the creation script provided by the course (not included in this repository, as it is UNED course material). 
  
 ## 📊 Example Calculations
 - Production: 3 cappuccinos with 20 g coffee, 200 ml milk and 10 g sugar per unit → consumes 60 g coffee, 600 ml milk and 30 g sugar.
