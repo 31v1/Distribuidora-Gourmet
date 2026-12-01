@@ -50,15 +50,17 @@ A C# Windows Forms system developed as part of the Advanced Programming course a
   - Multithreading and synchronization with locks
  
 ## 📂 Project Structure
-- v1-Desktop-InMemory/ → Stage 1 solution
-  - Entities → Ingrediente, Producto, RecetaProducto, Cajero, Cliente, Produccion, Venta
-  - Data Access → object arrays with capacity control
-  - Business Logic → validations, production and sales calculations
-  - Presentation → Windows Forms (registration, production, sales and query forms)
-- v2-Client-Server-SQL/ → Stage 2 solution
-  - Shared class library → entities used by both client and server
-  - Server → TCP listener, threads, database access, admin forms and event log
-  - Client → login, online orders and purchase history
+- **v1-Desktop-InMemory/** → Stage 1 solution (Proyecto1.slnx)
+  - CapaEntidades → entity classes: Ingrediente, Producto, RecetaProducto, Cajero, Cliente, Produccion, Venta
+  - CapaAccesoDatos → object arrays with capacity control, one data class per entity
+  - CapaLogicaNegocio → validations, business rules, production and sales calculations
+  - CapaPresentacion → Windows Forms (registration, production, sales and query forms)
+- **v2-Client-Server-SQL/** → Stage 2 solution (Proyecto2.slnx)
+  - CapaEntidades → entity classes shared by the server and the client
+  - CapaAccesoDatos → SQL Server access with ADO.NET
+  - CapaLogicaNegocio → validations, business rules, production and sales calculations
+  - ServidorGourmet → TCP server: listens for clients, handles each one in its own thread, admin forms and real-time event log
+  - ClienteGourmet → client app: login, online orders and purchase history
  
 ## ▶️ How to Run (Stage 2)
 1. Create the database in SQL Server (Express) using SSMS.
