@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CapaAccesoDatos/CapaAccesoDatos.csproj" />
+  <Project Path="CapaEntidades/CapaEntidades.csproj" />
+  <Project Path="CapaLogicaNegocio/CapaLogicaNegocio.csproj" Id="aefe3695-a8b0-4eb0-9537-70590a3c0e04" />
+  <Project Path="ClienteGourmet/ClienteGourmet.csproj" Id="d15f9889-bc10-4d6f-b7b1-d02e28fbefc8" />
+  <Project Path="ServidorGourmet/ServidorGourmet.csproj" Id="faffbf51-756d-4a90-af97-f8bd0a889756" />
+</Solution>
